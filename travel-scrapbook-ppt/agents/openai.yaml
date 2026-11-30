@@ -1,4 +1,0 @@
-interface:
-  display_name: "旅游手账 PPT"
-  short_description: "用撕纸照片、路线时间轴和预算账单制作可编辑的旅游行程 PPT"
-  default_prompt: "使用 $travel-scrapbook-ppt 把我的旅行路线和照片做成可编辑的手账风 PPT。"
