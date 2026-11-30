@@ -1,0 +1,34 @@
+{
+  "canvas": { "width": 1280, "height": 720 },
+  "palette": {
+    "paper": "#f3ecd8",
+    "paperEdge": "#fffcf1",
+    "ink": "#2d251c",
+    "muted": "#594a39",
+    "rust": "#8b402d",
+    "evergreen": "#334a3e",
+    "cityRoute": "#b67d36",
+    "hikeRoute": "#788654",
+    "routeShadow": "#a19378",
+    "routeDash": "#f9eac8"
+  },
+  "fonts": {
+    "title": "Noto Sans CJK SC",
+    "body": "Noto Sans CJK SC",
+    "badge": "Georgia"
+  },
+  "sizesPx": {
+    "coverTitle": 100,
+    "coverSubtitle": 76,
+    "title": 50,
+    "subtitle": 20,
+    "stop": 26,
+    "body": 18,
+    "foodLabel": 17,
+    "price": 30,
+    "footnote": 15,
+    "badge": 18,
+    "pageNumber": 14
+  },
+  "routePx": { "width": 23, "dashWidth": 2.6, "shadowOffset": 5, "pin": 41 }
+}
